@@ -23,7 +23,7 @@ Those are real reductions. But a price per token is not the cost of trusted soft
 
 ### The physical floor is still real
 
-One physical bill sits underneath the token price. Nikkei reported in early November that DRAM prices had roughly doubled from the end of last year as manufacturers prioritised AI datacenter supply. High-bandwidth memory makes the tradeoff unusually direct: every bit of HBM produced is ordinary memory that is not. The International Energy Agency, meanwhile, expects datacenter electricity use to roughly double by 2030, even as energy per task keeps falling. Cheaper inference expands the menu of things we ask machines to do, and new grid connections are measured in years of permitting. You cannot generate a transmission line.
+One physical bill sits underneath the token price. Nikkei reported in early November that DRAM prices had roughly doubled from the end of last year as manufacturers prioritised AI datacenter supply. High-bandwidth memory makes the tradeoff unusually direct: every bit of HBM produced is ordinary memory that never gets made. The International Energy Agency, meanwhile, expects datacenter electricity use to roughly double by 2030, even as energy per task keeps falling. Cheaper inference expands the menu of things we ask machines to do, and new grid connections are measured in years of permitting. You cannot generate a transmission line.
 
 Both constraints matter for capacity planning and architecture. But they are one supporting point, not the main story. The more immediate constraint for most engineers is attention.
 
