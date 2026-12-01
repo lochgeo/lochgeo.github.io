@@ -96,6 +96,11 @@ include: ['_pages']
 paginate: 6
 paginate_path: /page:num/
 
+# Home page cards show a consistent teaser built from whole paragraphs of the
+# post body (see _includes/post-teaser.html). This is the rough word budget;
+# the real count runs slightly over so that no sentence is ever cut in half.
+home_teaser_words: 150
+
 # Exclude these files from your production _site
 exclude:
   - Gemfile

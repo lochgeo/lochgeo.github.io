@@ -14,7 +14,7 @@ layout: default
           </div>
         </a>
         <div class="entry">
-          {{ post.excerpt }}
+          {% include post-teaser.html post=post %}
         </div>
 
         <a href="{{ site.baseurl }}{{ post.url }}" class="read-more">Read More</a>

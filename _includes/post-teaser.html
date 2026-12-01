@@ -1,0 +1,48 @@
+{%- comment -%}
+  Home page teaser.
+
+  Collects whole paragraphs from the post body until roughly
+  `site.home_teaser_words` words are reached, so every card on the home page
+  shows about the same amount of text. Previously the card showed
+  `post.excerpt`, which was whatever the author happened to put before
+  `<!--more-->` - sometimes one short paragraph, sometimes five.
+
+  Paragraphs are read from the rendered HTML (`</p>` boundaries), so headings,
+  lists, code blocks, tables and figures are skipped and the teaser is plain
+  prose that never stops mid-sentence. `<!--more-->` comments are stripped by
+  the same mechanism.
+
+  Paragraphs that end in a colon are lead-ins to a list, snippet or image we do
+  not render, so once the teaser has a reasonable amount of text it stops
+  before one of those rather than dangling on the colon. A short teaser keeps
+  them, otherwise a post that opens with "Some of these are:" would be empty.
+
+  Usage:
+    {% include post-teaser.html post=post %}
+    {% include post-teaser.html post=post words=220 %}
+{%- endcomment -%}
+
+{%- assign teaser_limit = include.words | default: site.home_teaser_words | default: 150 -%}
+{%- assign teaser_floor = teaser_limit | divided_by: 2 -%}
+{%- assign teaser_words = 0 -%}
+{%- assign teaser_chunks = include.post.content | split: '</p>' -%}
+
+{%- for teaser_chunk in teaser_chunks -%}
+  {%- assign teaser_parts = teaser_chunk | split: '<p>' -%}
+  {%- if teaser_parts.size > 1 -%}
+    {%- assign teaser_paragraph = teaser_parts | last | strip -%}
+    {%- assign teaser_prose = teaser_paragraph | strip_html | strip -%}
+    {%- assign teaser_last_char = teaser_prose | slice: -1, 1 -%}
+    {%- if teaser_last_char == ':' and teaser_words >= teaser_floor -%}
+      {%- break -%}
+    {%- endif -%}
+    {%- if teaser_prose != '' -%}
+      <p>{{ teaser_paragraph }}</p>
+      {%- assign teaser_added = teaser_prose | number_of_words -%}
+      {%- assign teaser_words = teaser_words | plus: teaser_added -%}
+      {%- if teaser_words >= teaser_limit -%}
+        {%- break -%}
+      {%- endif -%}
+    {%- endif -%}
+  {%- endif -%}
+{%- endfor -%}

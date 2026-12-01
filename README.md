@@ -44,6 +44,19 @@ tags: [tag1, tag2]
 Your post content starts here...
 ```
 
+### Home page teasers
+
+The home page does not use `<!--more-->` to decide how much of a post to show.
+Instead, `_includes/post-teaser.html` collects whole paragraphs from the post
+body until it has roughly `home_teaser_words` words (150 by default, set in
+`_config.yml`). That keeps every card on the home page about the same length
+and guarantees the teaser never stops mid-sentence.
+
+The teaser renders prose only: headings, lists, code blocks, tables, and
+figures are skipped. `<!--more-->` is still respected by `post.excerpt`, which
+feeds the Open Graph description and the search index, so you can keep using it
+for those.
+
 ## Project Structure
 
 - **`_config.yml`**: Main Jekyll configuration.
