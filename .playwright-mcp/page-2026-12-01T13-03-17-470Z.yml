@@ -1,0 +1,537 @@
+- generic [active] [ref=f2e1]:
+  - banner [ref=f2e2]:
+    - navigation [ref=f2e3]:
+      - list [ref=f2e4]:
+        - listitem [ref=f2e5]:
+          - link "lochgeo's blog" [ref=f2e6] [cursor=pointer]:
+            - /url: /
+      - list [ref=f2e8]:
+        - listitem [ref=f2e9]:
+          - link "Home" [ref=f2e10] [cursor=pointer]:
+            - /url: /
+        - listitem [ref=f2e11]:
+          - link "Search" [ref=f2e12] [cursor=pointer]:
+            - /url: /search
+        - listitem [ref=f2e13]:
+          - link "Reading" [ref=f2e14] [cursor=pointer]:
+            - /url: /reading
+        - listitem [ref=f2e15]:
+          - link "About" [ref=f2e16] [cursor=pointer]:
+            - /url: /about
+        - listitem [ref=f2e17]:
+          - link "Archive" [ref=f2e18] [cursor=pointer]:
+            - /url: /archive
+  - main [ref=f2e19]:
+    - generic [ref=f2e20]:
+      - article [ref=f2e22]:
+        - heading "Categories" [level=1] [ref=f2e23]
+        - generic [ref=f2e24]:
+          - navigation "Categories" [ref=f2e25]:
+            - link "AI & Work 12" [ref=f2e26] [cursor=pointer]:
+              - /url: "#ai-work"
+              - text: AI & Work
+              - generic [ref=f2e27]: "12"
+            - link "AI Agents 10" [ref=f2e28] [cursor=pointer]:
+              - /url: "#ai-agents"
+              - text: AI Agents
+              - generic [ref=f2e29]: "10"
+            - link "Architecture 12" [ref=f2e30] [cursor=pointer]:
+              - /url: "#architecture"
+              - text: Architecture
+              - generic [ref=f2e31]: "12"
+            - link "Cloud 5" [ref=f2e32] [cursor=pointer]:
+              - /url: "#cloud"
+              - text: Cloud
+              - generic [ref=f2e33]: "5"
+            - link "Containers & Kubernetes 7" [ref=f2e34] [cursor=pointer]:
+              - /url: "#containers-kubernetes"
+              - text: Containers & Kubernetes
+              - generic [ref=f2e35]: "7"
+            - link "Generative AI 14" [ref=f2e36] [cursor=pointer]:
+              - /url: "#generative-ai"
+              - text: Generative AI
+              - generic [ref=f2e37]: "14"
+            - link "Life & Career 6" [ref=f2e38] [cursor=pointer]:
+              - /url: "#life-career"
+              - text: Life & Career
+              - generic [ref=f2e39]: "6"
+            - link "Observability 4" [ref=f2e40] [cursor=pointer]:
+              - /url: "#observability"
+              - text: Observability
+              - generic [ref=f2e41]: "4"
+            - link "Security 6" [ref=f2e42] [cursor=pointer]:
+              - /url: "#security"
+              - text: Security
+              - generic [ref=f2e43]: "6"
+          - region "AI & Work 12 posts" [ref=f2e44]:
+            - heading "AI & Work 12 posts" [level=2] [ref=f2e45]:
+              - text: AI & Work
+              - generic [ref=f2e46]: 12 posts
+            - list [ref=f2e47]:
+              - listitem [ref=f2e48]:
+                - link "Nov 28 Half the Web Is a Draft" [ref=f2e49] [cursor=pointer]:
+                  - /url: /half-the-web-is-a-draft/
+                  - time [ref=f2e50]: Nov 28
+                  - generic [ref=f2e51]: Half the Web Is a Draft
+              - listitem [ref=f2e52]:
+                - link "Nov 22 What Still Costs Money When Code Is Free" [ref=f2e53] [cursor=pointer]:
+                  - /url: /what-still-costs-money-when-code-is-free/
+                  - time [ref=f2e54]: Nov 22
+                  - generic [ref=f2e55]: What Still Costs Money When Code Is Free
+              - listitem [ref=f2e56]:
+                - link "Nov 13 Three People, One Problem" [ref=f2e57] [cursor=pointer]:
+                  - /url: /three-people-one-problem/
+                  - time [ref=f2e58]: Nov 13
+                  - generic [ref=f2e59]: Three People, One Problem
+              - listitem [ref=f2e60]:
+                - link "Nov 1 Manual Override" [ref=f2e61] [cursor=pointer]:
+                  - /url: /manual-override/
+                  - time [ref=f2e62]: Nov 1
+                  - generic [ref=f2e63]: Manual Override
+              - listitem [ref=f2e64]:
+                - link "Oct 15 The Ladder Lost Its Bottom Rung" [ref=f2e65] [cursor=pointer]:
+                  - /url: /ladder-lost-bottom-rung/
+                  - time [ref=f2e66]: Oct 15
+                  - generic [ref=f2e67]: The Ladder Lost Its Bottom Rung
+              - listitem [ref=f2e68]:
+                - link "Sep 14 Slow Down So the Brakes Can Catch Up" [ref=f2e69] [cursor=pointer]:
+                  - /url: /pacing-the-frontier/
+                  - time [ref=f2e70]: Sep 14
+                  - generic [ref=f2e71]: Slow Down So the Brakes Can Catch Up
+              - listitem [ref=f2e72]:
+                - link "Jul 4 The Agent Found the Bug, I Carried the Coffee" [ref=f2e73] [cursor=pointer]:
+                  - /url: /debugging-on-autopilot-who-still-learns/
+                  - time [ref=f2e74]: Jul 4
+                  - generic [ref=f2e75]: The Agent Found the Bug, I Carried the Coffee
+              - listitem [ref=f2e76]:
+                - link "May 28 Faster Feelings, Slower Merges - What Our AI Numbers Actually Showed" [ref=f2e77] [cursor=pointer]:
+                  - /url: /ai-productivity-numbers-vs-feelings/
+                  - time [ref=f2e78]: May 28
+                  - generic [ref=f2e79]: Faster Feelings, Slower Merges - What Our AI Numbers Actually Showed
+              - listitem [ref=f2e80]:
+                - link "Mar 28 Model Risk Board - Getting My LLM App Past the People Paid to Say No" [ref=f2e81] [cursor=pointer]:
+                  - /url: /llm-model-risk-board/
+                  - time [ref=f2e82]: Mar 28
+                  - generic [ref=f2e83]: Model Risk Board - Getting My LLM App Past the People Paid to Say No
+              - listitem [ref=f2e84]:
+                - link "Feb 5 Learn It Deeply - The Skills Autocomplete Cannot Give You" [ref=f2e85] [cursor=pointer]:
+                  - /url: /junior-developers-learn-deeply/
+                  - time [ref=f2e86]: Feb 5
+                  - generic [ref=f2e87]: Learn It Deeply - The Skills Autocomplete Cannot Give You
+              - listitem [ref=f2e88]:
+                - link "May 30 Vibe Coding - Somebody Still Has to Read the Diff" [ref=f2e89] [cursor=pointer]:
+                  - /url: /vibe-coding-read-the-diff/
+                  - time [ref=f2e90]: May 30
+                  - generic [ref=f2e91]: Vibe Coding - Somebody Still Has to Read the Diff
+              - listitem [ref=f2e92]:
+                - 'link "May 17 Web & AI: Lessons from Web Apps for the coming AI Era" [ref=f2e93] [cursor=pointer]':
+                  - /url: /Internet-and-AI/
+                  - time [ref=f2e94]: May 17
+                  - generic [ref=f2e95]: "Web & AI: Lessons from Web Apps for the coming AI Era"
+          - region "AI Agents 10 posts" [ref=f2e96]:
+            - heading "AI Agents 10 posts" [level=2] [ref=f2e97]:
+              - text: AI Agents
+              - generic [ref=f2e98]: 10 posts
+            - list [ref=f2e99]:
+              - listitem [ref=f2e100]:
+                - link "Sep 25 Postgres Is Eating the Agent Stack" [ref=f2e101] [cursor=pointer]:
+                  - /url: /postgres-eating-agent-stack/
+                  - time [ref=f2e102]: Sep 25
+                  - generic [ref=f2e103]: Postgres Is Eating the Agent Stack
+              - listitem [ref=f2e104]:
+                - link "Aug 24 I Don't Ship Agents Without an Eval Gate" [ref=f2e105] [cursor=pointer]:
+                  - /url: /eval-driven-development-tests-are-llms/
+                  - time [ref=f2e106]: Aug 24
+                  - generic [ref=f2e107]: I Don't Ship Agents Without an Eval Gate
+              - listitem [ref=f2e108]:
+                - link "Jul 28 Agent Memory Is the New Capacity Planning" [ref=f2e109] [cursor=pointer]:
+                  - /url: /agent-memory-assistant-remembers/
+                  - time [ref=f2e110]: Jul 28
+                  - generic [ref=f2e111]: Agent Memory Is the New Capacity Planning
+              - listitem [ref=f2e112]:
+                - link "Feb 28 Background Agents - When the Backlog Opens Its Own Pull Requests" [ref=f2e113] [cursor=pointer]:
+                  - /url: /background-agents-backlog-pull-requests/
+                  - time [ref=f2e114]: Feb 28
+                  - generic [ref=f2e115]: Background Agents - When the Backlog Opens Its Own Pull Requests
+              - listitem [ref=f2e116]:
+                - link "Dec 21 Model Routing - Stop Sending Everything to the Expensive Model" [ref=f2e117] [cursor=pointer]:
+                  - /url: /model-routing-cascade/
+                  - time [ref=f2e118]: Dec 21
+                  - generic [ref=f2e119]: Model Routing - Stop Sending Everything to the Expensive Model
+              - listitem [ref=f2e120]:
+                - link "Oct 14 Context Engineering - Prompts Got a Promotion" [ref=f2e121] [cursor=pointer]:
+                  - /url: /context-engineering-prompts-got-a-promotion/
+                  - time [ref=f2e122]: Oct 14
+                  - generic [ref=f2e123]: Context Engineering - Prompts Got a Promotion
+              - listitem [ref=f2e124]:
+                - link "Aug 7 AGENTS.md - Every Repo Now Needs Two READMEs" [ref=f2e125] [cursor=pointer]:
+                  - /url: /agents-md-two-readmes/
+                  - time [ref=f2e126]: Aug 7
+                  - generic [ref=f2e127]: AGENTS.md - Every Repo Now Needs Two READMEs
+              - listitem [ref=f2e128]:
+                - link "Jan 13 MCP - The Protocol That Might Finally Make Agents Useful" [ref=f2e129] [cursor=pointer]:
+                  - /url: /mcp-early-traction-agent-tooling/
+                  - time [ref=f2e130]: Jan 13
+                  - generic [ref=f2e131]: MCP - The Protocol That Might Finally Make Agents Useful
+              - listitem [ref=f2e132]:
+                - link "Jun 22 Tool Use - The Agent Is Just a Loop With Better Manners" [ref=f2e133] [cursor=pointer]:
+                  - /url: /tool-use-agent-loop/
+                  - time [ref=f2e134]: Jun 22
+                  - generic [ref=f2e135]: Tool Use - The Agent Is Just a Loop With Better Manners
+              - listitem [ref=f2e136]:
+                - link "Feb 6 RAG - When Retrieval Is the Bug, Not the Model" [ref=f2e137] [cursor=pointer]:
+                  - /url: /rag-retrieval-is-the-bug/
+                  - time [ref=f2e138]: Feb 6
+                  - generic [ref=f2e139]: RAG - When Retrieval Is the Bug, Not the Model
+          - region "Architecture 12 posts" [ref=f2e140]:
+            - heading "Architecture 12 posts" [level=2] [ref=f2e141]:
+              - text: Architecture
+              - generic [ref=f2e142]: 12 posts
+            - list [ref=f2e143]:
+              - listitem [ref=f2e144]:
+                - link "Sep 25 Postgres Is Eating the Agent Stack" [ref=f2e145] [cursor=pointer]:
+                  - /url: /postgres-eating-agent-stack/
+                  - time [ref=f2e146]: Sep 25
+                  - generic [ref=f2e147]: Postgres Is Eating the Agent Stack
+              - listitem [ref=f2e148]:
+                - link "Aug 6 What a Packed Room Taught Me About Backpressure" [ref=f2e149] [cursor=pointer]:
+                  - /url: /backpressure-say-no-gracefully/
+                  - time [ref=f2e150]: Aug 6
+                  - generic [ref=f2e151]: What a Packed Room Taught Me About Backpressure
+              - listitem [ref=f2e152]:
+                - link "Mar 14 Flaky Tests - Stop Hitting Rerun and Start Quarantining on Purpose" [ref=f2e153] [cursor=pointer]:
+                  - /url: /flaky-tests-quarantine/
+                  - time [ref=f2e154]: Mar 14
+                  - generic [ref=f2e155]: Flaky Tests - Stop Hitting Rerun and Start Quarantining on Purpose
+              - listitem [ref=f2e156]:
+                - link "Jan 8 Database Migrations - Expand Before You Contract" [ref=f2e157] [cursor=pointer]:
+                  - /url: /database-migrations-expand-contract/
+                  - time [ref=f2e158]: Jan 8
+                  - generic [ref=f2e159]: Database Migrations - Expand Before You Contract
+              - listitem [ref=f2e160]:
+                - link "Jul 16 Circuit Breakers - Stop Calling a Service That Is Already On Fire" [ref=f2e161] [cursor=pointer]:
+                  - /url: /resilience4j-circuit-breakers/
+                  - time [ref=f2e162]: Jul 16
+                  - generic [ref=f2e163]: Circuit Breakers - Stop Calling a Service That Is Already On Fire
+              - listitem [ref=f2e164]:
+                - link "Jul 1 The Art of Debugging" [ref=f2e165] [cursor=pointer]:
+                  - /url: /Art-of-Debugging/
+                  - time [ref=f2e166]: Jul 1
+                  - generic [ref=f2e167]: The Art of Debugging
+              - listitem [ref=f2e168]:
+                - link "May 14 Spring Boot for a .NET Brain - Same Job, Different Dialect" [ref=f2e169] [cursor=pointer]:
+                  - /url: /spring-boot-for-dotnet-brain/
+                  - time [ref=f2e170]: May 14
+                  - generic [ref=f2e171]: Spring Boot for a .NET Brain - Same Job, Different Dialect
+              - listitem [ref=f2e172]:
+                - link "Mar 9 Modernizing the Beast" [ref=f2e173] [cursor=pointer]:
+                  - /url: /Legacy-Modernization/
+                  - time [ref=f2e174]: Mar 9
+                  - generic [ref=f2e175]: Modernizing the Beast
+              - listitem [ref=f2e176]:
+                - link "Feb 3 Agility in Software Architectures" [ref=f2e177] [cursor=pointer]:
+                  - /url: /Agility-Software-Architecture/
+                  - time [ref=f2e178]: Feb 3
+                  - generic [ref=f2e179]: Agility in Software Architectures
+              - listitem [ref=f2e180]:
+                - link "Jan 10 Software Architectures" [ref=f2e181] [cursor=pointer]:
+                  - /url: /Software-Architectures/
+                  - time [ref=f2e182]: Jan 10
+                  - generic [ref=f2e183]: Software Architectures
+              - listitem [ref=f2e184]:
+                - link "Aug 8 Internal Developer Portals - Stop Asking Slack Who Owns That Service" [ref=f2e185] [cursor=pointer]:
+                  - /url: /internal-developer-portals/
+                  - time [ref=f2e186]: Aug 8
+                  - generic [ref=f2e187]: Internal Developer Portals - Stop Asking Slack Who Owns That Service
+              - listitem [ref=f2e188]:
+                - link "Jun 24 Feature Flags - Deploy Dark, Release When Ready" [ref=f2e189] [cursor=pointer]:
+                  - /url: /feature-flags-deploy-release/
+                  - time [ref=f2e190]: Jun 24
+                  - generic [ref=f2e191]: Feature Flags - Deploy Dark, Release When Ready
+          - region "Cloud 5 posts" [ref=f2e192]:
+            - heading "Cloud 5 posts" [level=2] [ref=f2e193]:
+              - text: Cloud
+              - generic [ref=f2e194]: 5 posts
+            - list [ref=f2e195]:
+              - listitem [ref=f2e196]:
+                - link "Apr 18 Object Storage - Storing Is Cheap, Getting It Out Is the Bill" [ref=f2e197] [cursor=pointer]:
+                  - /url: /object-storage-lifecycle-egress/
+                  - time [ref=f2e198]: Apr 18
+                  - generic [ref=f2e199]: Object Storage - Storing Is Cheap, Getting It Out Is the Bill
+              - listitem [ref=f2e200]:
+                - link "May 29 Load Balancing - A Balancing Act" [ref=f2e201] [cursor=pointer]:
+                  - /url: /Load-Balancer/
+                  - time [ref=f2e202]: May 29
+                  - generic [ref=f2e203]: Load Balancing - A Balancing Act
+              - listitem [ref=f2e204]:
+                - link "Oct 16 FinOps - When the Cloud Bill Stops Being Weather" [ref=f2e205] [cursor=pointer]:
+                  - /url: /finops-cloud-bill/
+                  - time [ref=f2e206]: Oct 16
+                  - generic [ref=f2e207]: FinOps - When the Cloud Bill Stops Being Weather
+              - listitem [ref=f2e208]:
+                - link "Jun 1 Serverless vs Containers - Stop Picking Sides" [ref=f2e209] [cursor=pointer]:
+                  - /url: /serverless-vs-containers/
+                  - time [ref=f2e210]: Jun 1
+                  - generic [ref=f2e211]: Serverless vs Containers - Stop Picking Sides
+              - listitem [ref=f2e212]:
+                - link "Mar 24 Multi-Cloud - The Slide Deck Promise and the Terraform Hangover" [ref=f2e213] [cursor=pointer]:
+                  - /url: /multicloud-terraform-regret/
+                  - time [ref=f2e214]: Mar 24
+                  - generic [ref=f2e215]: Multi-Cloud - The Slide Deck Promise and the Terraform Hangover
+          - region "Containers & Kubernetes 7 posts" [ref=f2e216]:
+            - heading "Containers & Kubernetes 7 posts" [level=2] [ref=f2e217]:
+              - text: Containers & Kubernetes
+              - generic [ref=f2e218]: 7 posts
+            - list [ref=f2e219]:
+              - listitem [ref=f2e220]:
+                - link "Jul 30 Managing Kubernetes using Rancher" [ref=f2e221] [cursor=pointer]:
+                  - /url: /Managing-Kubernetes/
+                  - time [ref=f2e222]: Jul 30
+                  - generic [ref=f2e223]: Managing Kubernetes using Rancher
+              - listitem [ref=f2e224]:
+                - link "Dec 4 Nomad & Kubernetes - David vs Goliath played out in container orchestration" [ref=f2e225] [cursor=pointer]:
+                  - /url: /Kubernetes-Nomad/
+                  - time [ref=f2e226]: Dec 4
+                  - generic [ref=f2e227]: Nomad & Kubernetes - David vs Goliath played out in container orchestration
+              - listitem [ref=f2e228]:
+                - link "Apr 16 GitOps - Stop kubectl-apply-ing Your Way to Prod" [ref=f2e229] [cursor=pointer]:
+                  - /url: /gitops-argo-cd/
+                  - time [ref=f2e230]: Apr 16
+                  - generic [ref=f2e231]: GitOps - Stop kubectl-apply-ing Your Way to Prod
+              - listitem [ref=f2e232]:
+                - link "Oct 22 Kubernetes Requests and Limits - Paying for Air" [ref=f2e233] [cursor=pointer]:
+                  - /url: /kubernetes-requests-limits-cost/
+                  - time [ref=f2e234]: Oct 22
+                  - generic [ref=f2e235]: Kubernetes Requests and Limits - Paying for Air
+              - listitem [ref=f2e236]:
+                - link "Jul 9 WSL 2 - Finally a Real Linux Kernel on My Windows Laptop" [ref=f2e237] [cursor=pointer]:
+                  - /url: /wsl2-docker-home-lab/
+                  - time [ref=f2e238]: Jul 9
+                  - generic [ref=f2e239]: WSL 2 - Finally a Real Linux Kernel on My Windows Laptop
+              - listitem [ref=f2e240]:
+                - link "Nov 14 Kubernetes 1.16 - When the Old APIs Stop Answering" [ref=f2e241] [cursor=pointer]:
+                  - /url: /kubernetes-116-deprecated-apis/
+                  - time [ref=f2e242]: Nov 14
+                  - generic [ref=f2e243]: Kubernetes 1.16 - When the Old APIs Stop Answering
+              - listitem [ref=f2e244]:
+                - link "Sep 19 Fat Images and Thin Runtimes - Multi-stage Docker for .NET Core" [ref=f2e245] [cursor=pointer]:
+                  - /url: /docker-multistage-dotnet/
+                  - time [ref=f2e246]: Sep 19
+                  - generic [ref=f2e247]: Fat Images and Thin Runtimes - Multi-stage Docker for .NET Core
+          - region "Generative AI 14 posts" [ref=f2e248]:
+            - heading "Generative AI 14 posts" [level=2] [ref=f2e249]:
+              - text: Generative AI
+              - generic [ref=f2e250]: 14 posts
+            - list [ref=f2e251]:
+              - listitem [ref=f2e252]:
+                - link "Nov 9 Ask the Agent, Not the App" [ref=f2e253] [cursor=pointer]:
+                  - /url: /ask-the-agent-not-the-app/
+                  - time [ref=f2e254]: Nov 9
+                  - generic [ref=f2e255]: Ask the Agent, Not the App
+              - listitem [ref=f2e256]:
+                - link "Oct 25 Kimi K3.1 Pro - Open Weights Catch Up to the Frontier" [ref=f2e257] [cursor=pointer]:
+                  - /url: /kimi-k3-1-pro-open-weights-frontier/
+                  - time [ref=f2e258]: Oct 25
+                  - generic [ref=f2e259]: Kimi K3.1 Pro - Open Weights Catch Up to the Frontier
+              - listitem [ref=f2e260]:
+                - link "Oct 4 Is Gemini 4 Worth the Year-Long Wait?" [ref=f2e261] [cursor=pointer]:
+                  - /url: /gemini-4-argon/
+                  - time [ref=f2e262]: Oct 4
+                  - generic [ref=f2e263]: Is Gemini 4 Worth the Year-Long Wait?
+              - listitem [ref=f2e264]:
+                - link "Sep 4 GPT-6 Astra Won't Show Its Work" [ref=f2e265] [cursor=pointer]:
+                  - /url: /gpt-6-astra/
+                  - time [ref=f2e266]: Sep 4
+                  - generic [ref=f2e267]: GPT-6 Astra Won't Show Its Work
+              - listitem [ref=f2e268]:
+                - link "May 14 Mixture of Experts - My Old Laptop Runs Bigger Models Than It Should" [ref=f2e269] [cursor=pointer]:
+                  - /url: /mixture-of-experts-budget-laptop/
+                  - time [ref=f2e270]: May 14
+                  - generic [ref=f2e271]: Mixture of Experts - My Old Laptop Runs Bigger Models Than It Should
+              - listitem [ref=f2e272]:
+                - link "May 7 Local Models - My Laptop Is Running Production Now" [ref=f2e273] [cursor=pointer]:
+                  - /url: /local-models-running-production/
+                  - time [ref=f2e274]: May 7
+                  - generic [ref=f2e275]: Local Models - My Laptop Is Running Production Now
+              - listitem [ref=f2e276]:
+                - link "Mar 23 DeepSeek-R1 on a Budget Laptop - When Reasoning Models Come Home" [ref=f2e277] [cursor=pointer]:
+                  - /url: /deepseek-r1-local-laptop/
+                  - time [ref=f2e278]: Mar 23
+                  - generic [ref=f2e279]: DeepSeek-R1 on a Budget Laptop - When Reasoning Models Come Home
+              - listitem [ref=f2e280]:
+                - link "Nov 6 o1 - When the Model Starts Thinking Before Answering" [ref=f2e281] [cursor=pointer]:
+                  - /url: /o1-test-time-compute/
+                  - time [ref=f2e282]: Nov 6
+                  - generic [ref=f2e283]: o1 - When the Model Starts Thinking Before Answering
+              - listitem [ref=f2e284]:
+                - link "Aug 30 Structured Outputs - When Valid JSON Is Not Enough" [ref=f2e285] [cursor=pointer]:
+                  - /url: /structured-outputs-schema/
+                  - time [ref=f2e286]: Aug 30
+                  - generic [ref=f2e287]: Structured Outputs - When Valid JSON Is Not Enough
+              - listitem [ref=f2e288]:
+                - link "Nov 30 Local LLMs - The Model That Never Leaves My Laptop" [ref=f2e289] [cursor=pointer]:
+                  - /url: /local-llms-laptop/
+                  - time [ref=f2e290]: Nov 30
+                  - generic [ref=f2e291]: Local LLMs - The Model That Never Leaves My Laptop
+              - listitem [ref=f2e292]:
+                - link "Jun 6 Transformers - Age of ChatGPT" [ref=f2e293] [cursor=pointer]:
+                  - /url: /Transformers-Chatgpt/
+                  - time [ref=f2e294]: Jun 6
+                  - generic [ref=f2e295]: Transformers - Age of ChatGPT
+              - listitem [ref=f2e296]:
+                - link "Mar 2 ChatGPT API - Yesterday the Floodgates Opened" [ref=f2e297] [cursor=pointer]:
+                  - /url: /chatgpt-api-floodgates/
+                  - time [ref=f2e298]: Mar 2
+                  - generic [ref=f2e299]: ChatGPT API - Yesterday the Floodgates Opened
+              - listitem [ref=f2e300]:
+                - link "Dec 23 ChatGPT - Three Weeks In and I'm Still Checking Everything" [ref=f2e301] [cursor=pointer]:
+                  - /url: /chatgpt-three-weeks-in/
+                  - time [ref=f2e302]: Dec 23
+                  - generic [ref=f2e303]: ChatGPT - Three Weeks In and I'm Still Checking Everything
+              - listitem [ref=f2e304]:
+                - link "Jan 15 GitHub Copilot - My Pair Who Never Sleeps (And Sometimes Hallucinates)" [ref=f2e305] [cursor=pointer]:
+                  - /url: /github-copilot-pair-programmer/
+                  - time [ref=f2e306]: Jan 15
+                  - generic [ref=f2e307]: GitHub Copilot - My Pair Who Never Sleeps (And Sometimes Hallucinates)
+          - region "Life & Career 6 posts" [ref=f2e308]:
+            - heading "Life & Career 6 posts" [level=2] [ref=f2e309]:
+              - text: Life & Career
+              - generic [ref=f2e310]: 6 posts
+            - list [ref=f2e311]:
+              - listitem [ref=f2e312]:
+                - link "Nov 14 Time to Pray Between Keystrokes" [ref=f2e313] [cursor=pointer]:
+                  - /url: /time-to-pray-between-keystrokes/
+                  - time [ref=f2e314]: Nov 14
+                  - generic [ref=f2e315]: Time to Pray Between Keystrokes
+              - listitem [ref=f2e316]:
+                - 'link "May 5 Impostor Syndrome : Am I good enough?" [ref=f2e317] [cursor=pointer]':
+                  - /url: /Impostor-Syndrome/
+                  - time [ref=f2e318]: May 5
+                  - generic [ref=f2e319]: "Impostor Syndrome : Am I good enough?"
+              - listitem [ref=f2e320]:
+                - link "Sep 23 Crossing the Bridge Part 2 - Tips That Actually Helped" [ref=f2e321] [cursor=pointer]:
+                  - /url: /crossing-the-bridge-part-2/
+                  - time [ref=f2e322]: Sep 23
+                  - generic [ref=f2e323]: Crossing the Bridge Part 2 - Tips That Actually Helped
+              - listitem [ref=f2e324]:
+                - link "May 7 Mesmerising Mountains - Our trip to Gangtok & Darjeeling" [ref=f2e325] [cursor=pointer]:
+                  - /url: /Gangtok-Darjeeling/
+                  - time [ref=f2e326]: May 7
+                  - generic [ref=f2e327]: Mesmerising Mountains - Our trip to Gangtok & Darjeeling
+              - listitem [ref=f2e328]:
+                - link "Apr 19 Crossing the Bridge - Challenges of transitioning from an Individual Contributor to Management Role" [ref=f2e329] [cursor=pointer]:
+                  - /url: /Crossing-the-Bridge-Part-1/
+                  - time [ref=f2e330]: Apr 19
+                  - generic [ref=f2e331]: Crossing the Bridge - Challenges of transitioning from an Individual Contributor to Management Role
+              - listitem [ref=f2e332]:
+                - link "Apr 16 Remote Pairing - When the Desk Next Door Becomes a Link" [ref=f2e333] [cursor=pointer]:
+                  - /url: /remote-pairing-live-share/
+                  - time [ref=f2e334]: Apr 16
+                  - generic [ref=f2e335]: Remote Pairing - When the Desk Next Door Becomes a Link
+          - region "Observability 4 posts" [ref=f2e336]:
+            - heading "Observability 4 posts" [level=2] [ref=f2e337]:
+              - text: Observability
+              - generic [ref=f2e338]: 4 posts
+            - list [ref=f2e339]:
+              - listitem [ref=f2e340]:
+                - link "Jul 15 'It Hallucinated' Is Not a Root Cause" [ref=f2e341] [cursor=pointer]:
+                  - /url: /agent-observability-hallucination-not-root-cause/
+                  - time [ref=f2e342]: Jul 15
+                  - generic [ref=f2e343]: "'It Hallucinated' Is Not a Root Cause"
+              - listitem [ref=f2e344]:
+                - link "Nov 8 Open Telemetry - The Future of Observability?" [ref=f2e345] [cursor=pointer]:
+                  - /url: /Open-Telemetry/
+                  - time [ref=f2e346]: Nov 8
+                  - generic [ref=f2e347]: Open Telemetry - The Future of Observability?
+              - listitem [ref=f2e348]:
+                - link "Aug 31 Error Budgets - Permission to Ship, Permission to Stop" [ref=f2e349] [cursor=pointer]:
+                  - /url: /error-budgets-slo/
+                  - time [ref=f2e350]: Aug 31
+                  - generic [ref=f2e351]: Error Budgets - Permission to Ship, Permission to Stop
+              - listitem [ref=f2e352]:
+                - link "Dec 1 Correlation IDs - Following One Request Through the Noise" [ref=f2e353] [cursor=pointer]:
+                  - /url: /correlation-ids-dotnet/
+                  - time [ref=f2e354]: Dec 1
+                  - generic [ref=f2e355]: Correlation IDs - Following One Request Through the Noise
+          - region "Security 6 posts" [ref=f2e356]:
+            - heading "Security 6 posts" [level=2] [ref=f2e357]:
+              - text: Security
+              - generic [ref=f2e358]: 6 posts
+            - list [ref=f2e359]:
+              - listitem [ref=f2e360]:
+                - link "Nov 30 Build as If the Lock Will Break" [ref=f2e361] [cursor=pointer]:
+                  - /url: /build-as-if-the-lock-will-break/
+                  - time [ref=f2e362]: Nov 30
+                  - generic [ref=f2e363]: Build as If the Lock Will Break
+              - listitem [ref=f2e364]:
+                - link "Jun 20 Secrets and Certs - Rotation Is a Drill, Not a Ticket" [ref=f2e365] [cursor=pointer]:
+                  - /url: /secrets-certs-rotation-drill/
+                  - time [ref=f2e366]: Jun 20
+                  - generic [ref=f2e367]: Secrets and Certs - Rotation Is a Drill, Not a Ticket
+              - listitem [ref=f2e368]:
+                - link "Apr 15 Prompt Injection - The Longer the Context, the Bigger the Attack Surface" [ref=f2e369] [cursor=pointer]:
+                  - /url: /prompt-injection-long-context/
+                  - time [ref=f2e370]: Apr 15
+                  - generic [ref=f2e371]: Prompt Injection - The Longer the Context, the Bigger the Attack Surface
+              - listitem [ref=f2e372]:
+                - link "Jun 20 Bearer, pop the tokens" [ref=f2e373] [cursor=pointer]:
+                  - /url: /Bearer-Tokens/
+                  - time [ref=f2e374]: Jun 20
+                  - generic [ref=f2e375]: Bearer, pop the tokens
+              - listitem [ref=f2e376]:
+                - link "Nov 8 Zero Trust - The VPN Is Not the Castle Wall" [ref=f2e377] [cursor=pointer]:
+                  - /url: /zero-trust-beyond-the-vpn/
+                  - time [ref=f2e378]: Nov 8
+                  - generic [ref=f2e379]: Zero Trust - The VPN Is Not the Castle Wall
+              - listitem [ref=f2e380]:
+                - link "Feb 7 After SolarWinds - Who Builds Your Binaries?" [ref=f2e381] [cursor=pointer]:
+                  - /url: /after-solarwinds-supply-chain/
+                  - time [ref=f2e382]: Feb 7
+                  - generic [ref=f2e383]: After SolarWinds - Who Builds Your Binaries?
+      - complementary [ref=f2e384]:
+        - heading "Categories" [level=2] [ref=f2e385]
+        - list [ref=f2e386]:
+          - listitem [ref=f2e387]:
+            - link "AI & Work" [ref=f2e388] [cursor=pointer]:
+              - /url: /categories/#ai-work
+            - generic [ref=f2e389]: (12)
+          - listitem [ref=f2e390]:
+            - link "AI Agents" [ref=f2e391] [cursor=pointer]:
+              - /url: /categories/#ai-agents
+            - generic [ref=f2e392]: (10)
+          - listitem [ref=f2e393]:
+            - link "Architecture" [ref=f2e394] [cursor=pointer]:
+              - /url: /categories/#architecture
+            - generic [ref=f2e395]: (12)
+          - listitem [ref=f2e396]:
+            - link "Cloud" [ref=f2e397] [cursor=pointer]:
+              - /url: /categories/#cloud
+            - generic [ref=f2e398]: (5)
+          - listitem [ref=f2e399]:
+            - link "Containers & Kubernetes" [ref=f2e400] [cursor=pointer]:
+              - /url: /categories/#containers-kubernetes
+            - generic [ref=f2e401]: (7)
+          - listitem [ref=f2e402]:
+            - link "Generative AI" [ref=f2e403] [cursor=pointer]:
+              - /url: /categories/#generative-ai
+            - generic [ref=f2e404]: (14)
+          - listitem [ref=f2e405]:
+            - link "Life & Career" [ref=f2e406] [cursor=pointer]:
+              - /url: /categories/#life-career
+            - generic [ref=f2e407]: (6)
+          - listitem [ref=f2e408]:
+            - link "Observability" [ref=f2e409] [cursor=pointer]:
+              - /url: /categories/#observability
+            - generic [ref=f2e410]: (4)
+          - listitem [ref=f2e411]:
+            - link "Security" [ref=f2e412] [cursor=pointer]:
+              - /url: /categories/#security
+            - generic [ref=f2e413]: (6)
+  - contentinfo [ref=f2e414]:
+    - link [ref=f2e415] [cursor=pointer]:
+      - /url: https://github.com/lochgeo/lochgeo.github.io
+    - link [ref=f2e417] [cursor=pointer]:
+      - /url: /feed.xml
+    - link [ref=f2e419] [cursor=pointer]:
+      - /url: https://x.com/lochgeo
+    - paragraph [ref=f2e421]: © lochgeo 2026

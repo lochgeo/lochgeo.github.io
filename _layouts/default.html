@@ -54,6 +54,36 @@
       <p class="footer-copy">&copy; {{ site.author }} {{ "now" | date: "%Y" }}</p>
     </footer>
     <script>
+      // Publish the header height so anchors and the sticky sidebar clear it
+      (function () {
+        var header = document.querySelector('.site-header');
+        if (!header) return;
+
+        function sync() {
+          document.documentElement.style.setProperty('--site-header-height', header.offsetHeight + 'px');
+        }
+
+        sync();
+        window.addEventListener('resize', sync);
+        if (window.ResizeObserver) {
+          new ResizeObserver(sync).observe(header);
+        }
+
+        // A fragment landing can happen before the height is known
+        if (location.hash) {
+          var id;
+          try {
+            id = decodeURIComponent(location.hash.slice(1));
+          } catch (error) {
+            return;
+          }
+          var target = document.getElementById(id);
+          if (target && target.getBoundingClientRect().top < header.offsetHeight) {
+            target.scrollIntoView({ block: 'start', behavior: 'instant' });
+          }
+        }
+      })();
+
       // Close hamburger menu on link click / outside click / Escape
       (function () {
         var toggle = document.getElementById('nav-toggle');
@@ -116,6 +146,7 @@
             }
             var atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
             if (atBottom) current = sections[sections.length - 1];
+            if (!current) current = sections[0];
             setActive(current);
           });
         }

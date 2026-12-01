@@ -19,7 +19,7 @@ $font-cursive: "Great Vibes", "Dancing Script", cursive;
 }
 
 [id] {
-  scroll-margin-top: 5rem;
+  scroll-margin-top: calc(var(--site-header-height, 5rem) + 0.75rem);
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -247,7 +247,7 @@ $font-cursive: "Great Vibes", "Dancing Script", cursive;
 
 .home-sidebar {
   position: sticky;
-  top: 5rem;
+  top: calc(var(--site-header-height, 5rem) + 1rem);
 
   .sidebar-title {
     margin: 0 0 10px;

@@ -24,7 +24,7 @@ Why is that an all-hands emergency? Because an RSA public key is basically `(N, 
 The blast radius would hit two very different things:
 
 - **Recorded traffic vs. live identity:** A common panic is that every HTTPS connection on earth instantly becomes readable. Thanks to TLS 1.3, that part is mostly false. TLS 1.3 dropped static RSA key transport in favor of ephemeral key exchange with forward secrecy. Cracking a server's RSA certificate key today won't decrypt last week's captured TLS 1.3 traffic (though older legacy systems still doing static RSA key exchange or RSA-encrypted files and emails would be exposed).
-- **The real disaster is forgery:** RSA isn't just for encrypting secrets; it is how we prove identity. If an attacker can derive the private key of an RSA server certificate — or worse, an RSA intermediate or root Certificate Authority — they can mint valid certificates for domains they don't own. They can forge `RS256`-signed JWTs and OAuth assertions. They can sign malicious binaries so they pass OS and supply-chain verification as if they came from a trusted vendor.
+- **The real disaster is forgery:** RSA also proves identity. If an attacker can derive the private key of an RSA server certificate — or worse, an RSA intermediate or root Certificate Authority — they can mint valid certificates for domains they don't own. They can forge `RS256`-signed JWTs and OAuth assertions. They can sign malicious binaries so they pass OS and supply-chain verification as if they came from a trusted vendor.
 
 Even historical trust gets weird. Think about a software package or an archived audit record signed with an RSA key three years ago. Once that key can be factored by anyone with a GPU cluster, how do you prove the signature was actually made three years ago by the real publisher and not forged yesterday?
 
@@ -32,7 +32,7 @@ Even historical trust gets weird. Think about a software package or an archived 
 
 The next natural fear is: if an AI breaks RSA, does elliptic-curve cryptography (ECC) or post-quantum cryptography (PQC) fall the week after?
 
-Not automatically. These algorithms aren't just bigger padlocks of the same brand; they rely on completely different mathematical problems.
+Not automatically. These algorithms rely on completely different mathematical problems.
 
 | Cryptographic family | Underlying hard problem | If classical integer factoring is solved |
 | :--- | :--- | :--- |
@@ -95,4 +95,4 @@ Whether you work in a bank or on a small SaaS product, a few habits are worth bu
 - **Default away from RSA on new work.** There is very little reason for greenfield internal services or token issuers in 2026 to start on `RS256` when `ES256`/`EdDSA` is mature everywhere and hybrid PQC (`ML-KEM`) is already landing in TLS stacks.
 - **Rehearse rotation like an outage drill.** As I wrote a few months back about cert expiry, if your rotation process takes a six-week change board when everything is calm, it will completely fail you during a six-week global vulnerability window.
 
-The real lesson from this week's RSA rumor isn't that the sky is falling today. It is that cryptographic longevity is shrinking. We used to design systems assuming the algorithms were permanent and only the keys needed rotating. Going forward, we have to build systems assuming the algorithms themselves have an expiry date.
+The lesson from this week's RSA rumor is that cryptographic longevity is shrinking. We used to design systems assuming the algorithms were permanent and only the keys needed rotating. Going forward, we have to build systems assuming the algorithms themselves have an expiry date.
