@@ -4,7 +4,7 @@
     {% assign sorted_cats = site.categories | sort %}
     {% for category in sorted_cats %}
     <li>
-      <a href="{{ site.baseurl }}/categories/#{{ category[0] | slugize }}">{{ category[0] }}</a>
+      <a href="{{ site.baseurl }}/categories/#{{ category[0] | slugify }}">{{ category[0] }}</a>
       <span class="cat-count">({{ category[1].size }})</span>
     </li>
     {% endfor %}

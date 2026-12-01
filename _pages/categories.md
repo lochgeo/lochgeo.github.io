@@ -7,12 +7,12 @@ title: Categories
 {% assign sorted_categories = site.categories | sort %}
 <nav class="category-cloud" aria-label="Categories">
   {% for category in sorted_categories %}
-    <a class="category-pill" href="#{{ category[0] | slugize }}">{{ category[0] }} <span class="category-pill-count">{{ category[1].size }}</span></a>
+    <a class="category-pill" href="#{{ category[0] | slugify }}">{{ category[0] }} <span class="category-pill-count">{{ category[1].size }}</span></a>
   {% endfor %}
 </nav>
 
 {% for category in sorted_categories %}
-{% assign cat_slug = category[0] | slugize %}
+{% assign cat_slug = category[0] | slugify %}
 <section class="category-group" id="{{ cat_slug }}" aria-labelledby="{{ cat_slug }}-head">
   <h2 class="category-head" id="{{ cat_slug }}-head">
     {{ category[0] }}
