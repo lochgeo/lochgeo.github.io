@@ -3,7 +3,7 @@ layout: post
 title:  "Three People, One Problem"
 date:   2026-11-13 11:37:45 +0530
 comments: True
-categories: [Software, Generative AI]
+categories: [AI & Work]
 excerpt_separator: "<!--more-->"
 ---
 

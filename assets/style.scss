@@ -286,6 +286,11 @@ $font-cursive: "Great Vibes", "Dancing Script", cursive;
       color: var(--pico-primary);
       text-decoration: none;
     }
+
+    &.is-active {
+      color: var(--pico-primary);
+      font-weight: 600;
+    }
   }
 
   .cat-count {

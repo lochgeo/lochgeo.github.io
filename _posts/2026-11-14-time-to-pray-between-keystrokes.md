@@ -3,7 +3,7 @@ layout: post
 title:  "Time to Pray Between Keystrokes"
 date:   2026-11-14 08:00:00 +0530
 comments: True
-categories: [Experiences, Thoughts]
+categories: [Life & Career]
 excerpt_separator: "<!--more-->"
 ---
 

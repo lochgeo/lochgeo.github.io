@@ -3,7 +3,7 @@ layout: post
 title:  "Database Migrations - Expand Before You Contract"
 date:   2026-01-08 09:40:00 +0530
 comments: True
-categories: [Software, Architecture]
+categories: [Architecture]
 excerpt_separator: "<!--more-->"
 ---
 

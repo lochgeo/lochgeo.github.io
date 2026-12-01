@@ -3,7 +3,7 @@ layout: post
 title:  "Learn It Deeply - The Skills Autocomplete Cannot Give You"
 date:   2026-02-05 10:15:00 +0530
 comments: True
-categories: [Software, AI]
+categories: [AI & Work]
 excerpt_separator: "<!--more-->"
 ---
 

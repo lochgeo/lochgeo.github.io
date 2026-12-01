@@ -3,7 +3,7 @@ layout: post
 title:  "The Agent Found the Bug, I Carried the Coffee"
 date:   2026-07-04 10:15:00 +0530
 comments: True
-categories: [Software, AI]
+categories: [AI & Work]
 excerpt_separator: "<!--more-->"
 ---
 

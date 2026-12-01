@@ -3,7 +3,7 @@ layout: post
 title:  "What a Packed Room Taught Me About Backpressure"
 date:   2026-08-06 10:15:00 +0530
 comments: True
-categories: [Software, Architecture]
+categories: [Architecture]
 excerpt_separator: "<!--more-->"
 ---
 

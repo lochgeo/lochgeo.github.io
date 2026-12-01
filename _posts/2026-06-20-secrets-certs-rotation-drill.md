@@ -3,7 +3,7 @@ layout: post
 title:  "Secrets and Certs - Rotation Is a Drill, Not a Ticket"
 date:   2026-06-20 10:30:00 +0530
 comments: True
-categories: [Software, Security]
+categories: [Security]
 excerpt_separator: "<!--more-->"
 ---
 

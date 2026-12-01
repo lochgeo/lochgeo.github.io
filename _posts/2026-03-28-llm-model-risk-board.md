@@ -3,7 +3,7 @@ layout: post
 title:  "Model Risk Board - Getting My LLM App Past the People Paid to Say No"
 date:   2026-03-28 10:15:00 +0530
 comments: True
-categories: [Software, AI]
+categories: [AI & Work]
 excerpt_separator: "<!--more-->"
 ---
 A few weeks ago I demoed a small internal assistant to my team — a chat box over our runbooks and incident notes, Spring Boot service in front, retrieval over docs we already own, pinned model version behind it. People liked it. Then one senior asked the question that ended the celebration early: "Is it registered?" He did not mean the demo URL. He meant the model inventory.

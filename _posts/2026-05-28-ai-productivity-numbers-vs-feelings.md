@@ -3,7 +3,7 @@ layout: post
 title:  "Faster Feelings, Slower Merges - What Our AI Numbers Actually Showed"
 date:   2026-05-28 10:15:00 +0530
 comments: True
-categories: [Software, AI]
+categories: [AI & Work]
 excerpt_separator: "<!--more-->"
 ---
 

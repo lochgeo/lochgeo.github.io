@@ -3,7 +3,7 @@ layout: post
 title:  "Build as If the Lock Will Break"
 date:   2026-11-30 22:15:00 +0530
 comments: True
-categories: [Software, Security]
+categories: [Security]
 excerpt_separator: "<!--more-->"
 ---
 

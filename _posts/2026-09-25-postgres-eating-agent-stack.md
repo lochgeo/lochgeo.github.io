@@ -3,7 +3,7 @@ layout: post
 title:  "Postgres Is Eating the Agent Stack"
 date:   2026-09-25 05:20:00 +0530
 comments: True
-categories: [Software, Architecture]
+categories: [Architecture, AI Agents]
 excerpt_separator: "<!--more-->"
 ---
 

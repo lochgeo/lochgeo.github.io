@@ -3,7 +3,7 @@ layout: post
 title:  "Vibe Coding - Somebody Still Has to Read the Diff"
 date:   2025-05-30 09:41:00 +0530
 comments: True
-categories: [Generative AI]
+categories: [AI & Work]
 excerpt_separator: "<!--more-->"
 ---
 

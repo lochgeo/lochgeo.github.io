@@ -12,8 +12,9 @@ title: Categories
 </nav>
 
 {% for category in sorted_categories %}
-<section class="category-group">
-  <h2 class="category-head">
+{% assign cat_slug = category[0] | slugize %}
+<section class="category-group" id="{{ cat_slug }}" aria-labelledby="{{ cat_slug }}-head">
+  <h2 class="category-head" id="{{ cat_slug }}-head">
     {{ category[0] }}
     <span class="archive-count">{{ category[1].size }} post{% if category[1].size != 1 %}s{% endif %}</span>
   </h2>

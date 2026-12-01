@@ -3,7 +3,7 @@ layout: post
 title:  "Manual Override"
 date:   2026-11-01 05:20:00 +0530
 comments: True
-categories: [Software, AI]
+categories: [AI & Work]
 excerpt_separator: "<!--more-->"
 ---
 

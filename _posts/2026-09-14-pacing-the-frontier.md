@@ -3,7 +3,7 @@ layout: post
 title:  "Slow Down So the Brakes Can Catch Up"
 date:   2026-09-14 05:30:00 +0530
 comments: True
-categories: [Software, AI]
+categories: [AI & Work]
 excerpt_separator: "<!--more-->"
 ---
 

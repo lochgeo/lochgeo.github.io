@@ -3,7 +3,7 @@ layout: post
 title:  "Kimi K3.1 Pro - Open Weights Catch Up to the Frontier"
 date:   2026-10-25 14:45:00 +0530
 comments: True
-categories: [Software, Generative AI]
+categories: [Generative AI]
 excerpt_separator: <!--more-->
 ---
 

@@ -3,7 +3,7 @@ layout: post
 title:  "The Ladder Lost Its Bottom Rung"
 date:   2026-10-15 23:51:00 +0530
 comments: True
-categories: [Software, AI]
+categories: [AI & Work]
 excerpt_separator: "<!--more-->"
 ---
 

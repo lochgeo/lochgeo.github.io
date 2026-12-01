@@ -3,7 +3,7 @@ layout: post
 title:  "What Still Costs Money When Code Is Free"
 date:   2026-11-22 05:20:00 +0530
 comments: True
-categories: [Software, AI]
+categories: [AI & Work]
 excerpt_separator: "<!--more-->"
 ---
 

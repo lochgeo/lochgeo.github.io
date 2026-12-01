@@ -3,7 +3,7 @@ layout: post
 title:  "Flaky Tests - Stop Hitting Rerun and Start Quarantining on Purpose"
 date:   2026-03-14 10:30:00 +0530
 comments: True
-categories: [Software, Debugging]
+categories: [Architecture]
 excerpt_separator: "<!--more-->"
 ---
 Our Spring Boot services build on GitHub Actions ten, fifteen times a day, and for a month the pipeline had a habit I hated: a different integration test failed every other run, somebody hit re-run failed jobs, it went green, everybody moved on. The suite was green on paper and nobody believed a word it said.

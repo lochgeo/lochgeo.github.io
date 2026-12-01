@@ -3,7 +3,7 @@ layout: post
 title:  "Is Gemini 4 Worth the Year-Long Wait?"
 date:   2026-10-04 05:05:00 +0530
 comments: True
-categories: [Software, Generative AI]
+categories: [Generative AI]
 excerpt_separator: "<!--more-->"
 ---
 

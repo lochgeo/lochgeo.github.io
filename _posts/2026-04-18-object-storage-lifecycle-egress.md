@@ -3,7 +3,7 @@ layout: post
 title:  "Object Storage - Storing Is Cheap, Getting It Out Is the Bill"
 date:   2026-04-18 10:15:00 +0530
 comments: True
-categories: [Software, Cloud]
+categories: [Cloud]
 excerpt_separator: "<!--more-->"
 ---
 

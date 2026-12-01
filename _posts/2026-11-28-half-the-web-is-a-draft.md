@@ -3,7 +3,7 @@ layout: post
 title:  "Half the Web Is a Draft"
 date:   2026-11-28 09:30:00 +0530
 comments: True
-categories: [Software, AI]
+categories: [AI & Work]
 excerpt_separator: "<!--more-->"
 ---
 

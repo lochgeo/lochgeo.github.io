@@ -3,7 +3,7 @@ layout: post
 title:  "'It Hallucinated' Is Not a Root Cause"
 date:   2026-07-15 09:41:00 +0530
 comments: True
-categories: [Software, Observability]
+categories: [Observability]
 excerpt_separator: "<!--more-->"
 ---
 

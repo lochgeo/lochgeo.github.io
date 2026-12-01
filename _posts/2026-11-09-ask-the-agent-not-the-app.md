@@ -3,7 +3,7 @@ layout: post
 title:  "Ask the Agent, Not the App"
 date:   2026-11-09 05:35:00 +0530
 comments: True
-categories: [Software, AI]
+categories: [Generative AI]
 excerpt_separator: "<!--more-->"
 ---
 
