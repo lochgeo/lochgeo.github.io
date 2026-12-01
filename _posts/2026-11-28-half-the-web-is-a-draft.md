@@ -29,7 +29,7 @@ Search ranking is still holding back most of the flood. The catch is that develo
 
 We are all using the tools — in the 2026 Stack Overflow Developer Survey, 66% of developers reported using AI coding assistants or agents. Yet only 6.6% said they trust AI output for important work decisions, and 48% trust it only when they can easily verify it themselves. Nearly four out of five developers said source attribution is critical when evaluating a technical answer.
 
-Here is the stat from that survey that caught my eye: 16% of developers say they now visit Stack Overflow *more* often than before, specifically to double-check answers an AI gave them. The site is turning from the place where you ask a question into the place where you audit a machine's answer.
+The same survey found that 16% of developers say they now visit Stack Overflow *more* often than before, specifically to double-check answers an AI gave them. The site is turning from the place where you ask a question into the place where you audit a machine's answer.
 
 And that creates a nasty paradox, because almost nobody is asking questions in public anymore. Independent tallies of Stack Exchange data show the number of distinct users asking a question in an average month collapsed from 113,597 in 2016 to just 1,853 in 2026. First-time askers dropped from around 28,000 a month in 2022 to 634. Total questions and answers across the platform fell from 6.9 million in 2014 to 537,000 in 2025.
 
@@ -53,6 +53,6 @@ I still reach for coding agents and search every day, because they handle 80% of
 - **Go straight to the repo before reading the blog.** A merged commit, a test case in the repository, a changelog entry, or a GitHub issue where a maintainer replied — those are artifacts that had to survive contact with real code. A content-farm tutorial can hallucinate a configuration block, but it cannot fake a passing test in the library's main branch.
 - **Stop treating consensus as proof.** Ten years ago, if three different blog posts recommended the exact same config snippet, it probably worked. Today, four pages can agree simply because one wrong post got indexed first and three LLMs paraphrased it.
 - **Reproduce it in a tiny scratch file first.** Before I wire a suggested fix into a real service, I take two minutes to test the claim in isolation. Turning an answer into an executable check immediately filters out 90% of confident nonsense.
-- **Put the trail back into the public record.** This is the habit I'm trying hardest to rebuild. When a bug takes me more than an hour to untangle, the valuable artifact isn't just the final one-line fix — it's the exact version, the exact error message, and *why* the obvious answer failed.
+- **Put the trail back into the public record.** This is the habit I'm trying hardest to rebuild. When a bug takes me more than an hour to untangle, the valuable artifact is the final one-line fix plus the exact version, the exact error message, and *why* the obvious answer failed.
 
 I don't think the technical web is dead. The high-signal material is still out there, and search engines still do a reasonable job of floating it up when it exists. But the default texture of a search result has changed. What I trust now is a much smaller, sharper web: the diff, the issue thread, the official docs, and what I actually ran on my own machine.
