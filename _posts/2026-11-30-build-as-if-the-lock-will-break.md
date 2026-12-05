@@ -82,7 +82,7 @@ That misunderstands what a cryptographic algorithm actually is. Math does not ca
 
 And what happens in the extreme edge case where *all* known public-key math (RSA, ECC, and lattices) is eventually broken? We still wouldn't lose encryption itself. Symmetric cryptography like `AES-256` doesn't rely on number-theoretic trapdoors, and hash-based signatures (`SLH-DSA`) rely only on the collision resistance of hash functions. Two parties who already share a secret key could still talk securely.
 
-What we would lose is the open internet's trust model: the ability for two complete strangers — your browser and a website you have never visited before — to agree on a shared secret over a public wire without meeting in person first. Without public-key key establishment, digital trust shrinks back toward closed networks, pre-shared keys burned into hardware, out-of-band provisioning, and heavy central gatekeepers.
+What we would lose is the open internet's trust model: the ability for two complete strangers — your browser and a website you have never visited before — to agree on a shared secret over a public wire without meeting in person first. Without public-key key agreement, digital trust shrinks back toward closed networks, pre-shared keys burned into hardware, out-of-band provisioning, and heavy central gatekeepers.
 
 ### What actually helps
 
@@ -93,6 +93,6 @@ Whether you work in a bank or on a small SaaS product, a few habits are worth bu
 - **Build a cryptographic inventory now.** You cannot rotate what you cannot find. Know where RSA, ECC, specific key sizes, signing algorithms (`RS256` vs `ES256`), CAs, and HSM dependencies live across your services and vendor integrations.
 - **Stop hardcoding algorithm assumptions.** Treat cryptographic agility like database migrations. If swapping a JWT signing algorithm or a TLS cipher suite requires touching application business logic in forty repos, the architecture is the vulnerability.
 - **Default away from RSA on new work.** There is very little reason for greenfield internal services or token issuers in 2026 to start on `RS256` when `ES256`/`EdDSA` is mature everywhere and hybrid PQC (`ML-KEM`) is already landing in TLS stacks.
-- **Rehearse rotation like an outage drill.** As I wrote a few months back about cert expiry, if your rotation process takes a six-week change board when everything is calm, it will completely fail you during a six-week global vulnerability window.
+- **Rehearse rotation like an outage drill.** As I wrote a few months back about cert expiry, if your rotation process goes through a six-week change board when everything is calm, it will completely fail you during a six-week global vulnerability window.
 
 The lesson from this week's RSA rumor is that cryptographic longevity is shrinking. We used to design systems assuming the algorithms were permanent and only the keys needed rotating. Going forward, we have to build systems assuming the algorithms themselves have an expiry date.

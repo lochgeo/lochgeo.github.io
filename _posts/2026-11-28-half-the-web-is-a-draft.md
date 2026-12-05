@@ -7,7 +7,7 @@ categories: [AI & Work]
 excerpt_separator: "<!--more-->"
 ---
 
-I lost an entire evening last month chasing a configuration flag that does not exist.
+I lost an entire evening last month chasing a configuration flag that did not exist.
 
 I was wiring up a tool I hadn't touched in a year, hit a cryptic startup error, and searched for the message. Four different technical blogs gave me the exact same fix. They had the same structure, the same confident tone, and the same three-step advice — just lightly reworded, as if four people had paraphrased the same textbook. I pasted the setting in, restarted the service, and watched it fail with the exact same error. When I finally dug through the project's GitHub commits, I found out that flag had been renamed two major versions ago. None of the four articles had bothered to mention which version they were writing about.
 
@@ -27,7 +27,7 @@ Search ranking is still holding back most of the flood. The catch is that develo
 
 ### The real tax isn't reading, it's verifying
 
-We are all using the tools — in the 2026 Stack Overflow Developer Survey, 66% of developers reported using AI coding assistants or agents. Yet only 6.6% said they trust AI output for important work decisions, and 48% trust it only when they can easily verify it themselves. Nearly four out of five developers said source attribution is critical when evaluating a technical answer.
+We are all using the tools — in the 2026 Stack Overflow Developer Survey, 66% of developers reported using AI coding assistants or agents. Yet only 6.6% said they trust AI output for important work decisions, and 48% said they trust it only when they can easily verify it themselves. Nearly four out of five developers said source attribution is critical when evaluating a technical answer.
 
 The same survey found that 16% of developers say they now visit Stack Overflow *more* often than before, specifically to double-check answers an AI gave them. The site is turning from the place where you ask a question into the place where you audit a machine's answer.
 
@@ -49,7 +49,7 @@ Ironically, the one bright spot on Stack Overflow is that the trivial questions 
 
 I still reach for coding agents and search every day, because they handle 80% of routine plumbing in seconds. But when I'm debugging something unfamiliar, a few verification rules keep me from losing another evening to phantom flags:
 
-- **No version number, no trust.** If an article or snippet doesn't state which version of the runtime, framework, or CLI it targets, I treat it as a rumor until I've checked the official release notes. That single habit would have saved me my wasted night.
+- **No version number, no trust.** If an article or snippet doesn't state which version of the runtime, framework, or CLI it targets, I treat it as a rumor until I've checked the official release notes. That single habit would have saved me that wasted night.
 - **Go straight to the repo before reading the blog.** A merged commit, a test case in the repository, a changelog entry, or a GitHub issue where a maintainer replied — those are artifacts that had to survive contact with real code. A content-farm tutorial can hallucinate a configuration block, but it cannot fake a passing test in the library's main branch.
 - **Stop treating consensus as proof.** Ten years ago, if three different blog posts recommended the exact same config snippet, it probably worked. Today, four pages can agree simply because one wrong post got indexed first and three LLMs paraphrased it.
 - **Reproduce it in a tiny scratch file first.** Before I wire a suggested fix into a real service, I take two minutes to test the claim in isolation. Turning an answer into an executable check immediately filters out 90% of confident nonsense.
