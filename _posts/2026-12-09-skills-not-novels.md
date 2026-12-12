@@ -21,7 +21,7 @@ An always-loaded instruction file gets paid for on every single turn. That's the
 
 There's no retrieval in it either. Everything in the file is equally present, which means nothing in it is emphasised. The line that says "never touch the shared schema without the migration gate" sits at the same weight as my note preferring `isort` over manual import sorting. The model has no reason to prioritise one, so it doesn't.
 
-And then there's the human problem, which is the bigger one. Nobody reviews a diff to line 470 of a document everything depends on. It's the same reason the 900-line `utils.py` never gets refactored: too much to hold in your head, so you skim, so you approve. I've approved my own instruction file without reading it.
+And then there's the human problem, which is the bigger one. Nobody reviews a diff touching line 470 of a document everything depends on. It's the same reason the 900-line `utils.py` never gets refactored: too much to hold in your head, so you skim, so you approve. I've approved my own instruction file without reading it.
 
 ### A skill is a folder with a manifest
 
@@ -31,7 +31,7 @@ The loading behaviour is what matters, and it's called progressive disclosure. A
 
 That flips the economics. Reference material costs almost nothing until you need it. But once a skill loads, its content stays in context across turns, so every line becomes a recurring token cost. Long skills are cheap to keep and expensive to use.
 
-That has a consequence I keep coming back to. The most important line in a skill isn't in the instructions at all — it's the description. That's the routing key. If it doesn't say clearly when to use the skill, the skill never fires, or fires on the wrong task, and careful writing in the body can't save it. In Claude Code the description and `when_to_use` are truncated at 1,536 characters in the listing, so the routing key even has a budget. Writing it is closer to writing an index entry than prose.
+That has a consequence I keep coming back to. The most important line in a skill isn't in the instructions at all — it's the description. That's the routing key. If it doesn't say clearly when to use the skill, the skill never fires, or fires on the wrong task, and careful writing in the body can't save it. In Claude Code, the description and `when_to_use` are truncated at 1,536 characters in the listing, so the routing key even has a budget. Writing it is closer to writing an index entry than prose.
 
 ### The numbers behind the switch
 

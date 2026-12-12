@@ -43,7 +43,7 @@ I don't think frontier labs are going to let their flagship models degenerate in
 
 Software moves fast. Libraries deprecate flags, defaults flip, and APIs break. If the public human record stops getting updated because we all solve our bugs in private chat windows, while the public web keeps filling up with machine-generated remixes of 2023 tutorials, then the reference shelf we use to verify AI answers decays right when we need it most.
 
-Ironically, the one bright spot on Stack Overflow is that the trivial questions left first. A study in the *Journal of Systems and Software* noted that since ChatGPT arrived, the questions still being posted on Stack Overflow are longer, include more code, and tackle significantly harder problems. The shallow end emptied out; what remains is the gnarly edge-case debugging that an autocomplete loop couldn't solve on its own.
+Ironically, the one bright spot on Stack Overflow is that the trivial questions went first. A study in the *Journal of Systems and Software* noted that since ChatGPT arrived, the questions still being posted on Stack Overflow are longer, include more code, and tackle significantly harder problems. The shallow end emptied out; what remains is the gnarly edge-case debugging that an autocomplete loop couldn't solve on its own.
 
 ### What actually helps
 
