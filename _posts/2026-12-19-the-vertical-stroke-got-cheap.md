@@ -19,23 +19,23 @@ I don't have a tidy theory here. These are notes from the middle of the change, 
 
 <!--more-->
 
-### The dashboard and the reverse proxy
+### The dashboard and the job scheduler
 
 Take software engineering, the field I know best. Someone with no formal software background can now sit down with Claude, GPT or one of the coding agents and get a working dashboard out the other end. A couple of data sources, a few charts, an API, a deploy somewhere. That is exciting, and I don't want to sound like I'm sneering at it. More people can build useful things now, and a lot of them are building things they would never have attempted five years ago.
 
 The demo can be impressive. The interesting part is what happens when it meets its first real user. A source changes its schema. A query gets slow. Someone feeds it bad data. The person who has to maintain it next month doesn't understand how it was put together. AI can help with all of that too, if you know what to ask for and how to judge the answer. But it won't stop you from shipping something that looks finished and behaves like a liability. The gap between "it works" and "I trust it" is where most of the real work has always lived.
 
-Now ask the same person to build a reverse proxy. They might get one running. The model can generate the code, explain the configuration and help debug a 502 when the upstream misbehaves. But would they know what makes a good reverse proxy, or what happens to upstream connections when a backend quietly goes away? Someone still has to decide where TLS terminates and what that means for the hops behind it, which headers get stripped before a request is forwarded, and how auth, timeouts, rate limits and concurrency behave under load. None of those decisions show up on a dashboard.
+Now ask the same person to build a job scheduler — the unglamorous thing that runs recurring work in the background: nightly reports, cleanup tasks, reminder emails, file syncs. They might get a basic version running: a cron expression, a worker loop and a table of jobs. The model can generate all of that, explain the configuration and help when a run fails. But would they know what makes a good scheduler, or what happens when a job takes longer than its interval and the next run starts while the first is still going? Someone still has to decide how to stop overlapping runs, make handlers idempotent so a retry doesn't send the same email twice, handle a poison job that fails every time without blocking everything behind it, cope with missed runs after downtime and daylight-saving changes, shut down gracefully mid-job and know which failures should retry quietly and which should wake a human. None of that shows up in a tidy "job created" confirmation.
 
 **AI has lowered the barrier to building things. It has not lowered the barrier to building them well.**
 
 ### What the model can't sign off on
 
-Now flip the background. Put the same problem in front of someone who has spent years in software engineering, even if they've never written a reverse proxy. They understand HTTP, TLS, authentication and a reasonable amount about networking and distributed systems. Two years ago they would have reached for Nginx or HAProxy, and that would have been the sensible call. Today they can point a coding agent at the problem and end up with something small and purpose-built: only the features they need, none of the ones they don't. It isn't always the right answer. Mature infrastructure products carry years of operational scar tissue, and building your own proxy is still a commitment. But the economics of trying have changed.
+Now flip the background. Put the same problem in front of someone who has spent years in software engineering, even if they've never built a scheduler. They understand distributed systems, databases, retries and idempotency, and a reasonable amount about concurrency and failure handling. Two years ago they would have reached for an established scheduler such as Quartz or Hangfire, and that would have been the sensible call. Today they can point a coding agent at the problem and end up with something small and purpose-built: a daily report at six, a weekly cleanup, a handful of reminder emails, and none of the enterprise features they were never going to use. It isn't always the right answer. Mature scheduling products carry years of operational scar tissue around missed runs, daylight saving, duplicated jobs and auditing, and building your own scheduler is still a real commitment. But the economics of trying have changed.
 
 The difference isn't that one person has AI and the other doesn't. Both have it. One of them can tell whether the output is any good.
 
-I feel this at work, building agents and RAG systems. The model is happy to draft the retrieval pipeline, the prompts and the evaluation script. What it can't do is decide which data the agent should never see, what has to be documented so someone else can check it later or who is accountable when the answer is wrong. That part is still mine. A reverse proxy is the same story with different nouns: the model can produce something that runs; someone has to own whether it should.
+I feel this at work, building agents and RAG systems. The model is happy to draft the retrieval pipeline, the prompts and the evaluation script. What it can't do is decide which data the agent should never see, what has to be documented so someone else can check it later or who is accountable when the answer is wrong. That part is still mine. A scheduler is the same story with different nouns: the model can produce something that fires on time; someone has to own whether it should fire once, fire again after a failure or wake a human at 3am.
 
 ### When your edge stops feeling like an edge
 
@@ -57,13 +57,13 @@ The frontier work, the kind that creates genuinely new knowledge, will keep need
 
 ### Foundations matter more, not less
 
-Judgement isn't a generic substance you can apply to anything. You can't review a reverse proxy if you don't know what a proxy is doing. You can't challenge an architectural suggestion from a model if you don't know what a normal architecture looks like. You can't spot the security problem in a convincing-looking snippet if you've never learned how authentication, TLS or injection actually work.
+Judgement isn't a generic substance you can apply to anything. You can't review a scheduler if you don't know what it does when the previous run hasn't finished yet. You can't challenge an architectural suggestion from a model if you don't know what a normal architecture looks like. You can't spot the duplicate-send bug in a convincing-looking snippet if you've never learned how idempotency, locking and retries actually work.
 
 Recognition is not the same as understanding. A model can show you a pattern that looks familiar and be wrong in a way you won't notice until it's in production. The only defence I know is having enough of a mental model to know what you'd expect, what would surprise you and what you'd need to check.
 
 AI has made answers cheap. It has made explanations cheap too. What's still expensive is knowing which answer is wrong, which explanation is hand-wavy and which assumption the whole design rests on. Without foundations, you're mostly borrowing the model's judgement. With them, you get to use your own.
 
-I still think learning first and building second is the safer order when the stakes are real. But how you learn has changed. You can ask a model to explain how TLS termination works, push back when it glosses over a step, ask for a counterexample, then test it on a scratch cluster. That is a very different use of the tool than asking for a finished artefact. It is closer to having a patient tutor who will explain the same idea three times without making you feel slow. The trap is that the artefact is right there, and the tutor is optional. Optional things get skipped.
+I still think learning first and building second is the safer order when the stakes are real. But how you learn has changed. You can ask a model to explain how a scheduler stops the same job running twice, push back when it glosses over a step, ask for a counterexample, then test it with a job deliberately slower than its interval. That is a very different use of the tool than asking for a finished artefact. It is closer to having a patient tutor who will explain the same idea three times without making you feel slow. The trap is that the artefact is right there, and the tutor is optional. Optional things get skipped.
 
 ### Not just a software story
 
@@ -103,7 +103,7 @@ The old deal — spend the early part of your career going deep in one thing, th
 
 I don't have a neat checklist for any of this, and I'm suspicious of people who do. But a few habits have made the difference for me:
 
-- **Learn the layer below what you're building.** I don't need to write a reverse proxy from scratch to use one well, but I do want to understand TLS, auth, timeouts and what happens when an upstream dies. That's the layer where AI output either earns trust or doesn't.
+- **Learn the layer below what you're building.** I don't need to write a scheduler from scratch to use one well, but I do want to understand idempotency, retries, overlapping and missed runs, and what happens when a worker dies mid-job. That's the layer where AI output either earns trust or doesn't.
 - **Ask for the explanation, not just the artefact.** When I get code I don't fully understand, I make the model walk me through its assumptions and failure modes, then check the parts that matter. If I can't follow the answer, I'm not ready to ship it.
 - **Write down what "good" looks like before asking for output.** Even a rough list of constraints, failure cases and tests changes the result. It also shows me exactly what I don't understand yet.
 - **Spend a little of the saved time on a neighbouring field.** Not a second degree. One book, one course, one small project that sits next to what I already do. The connections rarely show up on day one. They show up later, when a problem stops looking like the one you've seen before.
