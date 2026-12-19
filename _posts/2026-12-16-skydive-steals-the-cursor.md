@@ -77,4 +77,4 @@ Second, **speed makes the review problem sharper, not softer**. OpenAI says safe
 
 Third, **I'm pricing it per completed task again**. The question isn't whether Skydive is faster than clicking, it's whether the 25 hours on Pro 500 turns into finished work I'd trust. For now I can't test any of that: macOS only, Pro tier, and my daily machine is a Windows IdeaPad. What I can say is that the design direction is right. Screenshot loops were a scaffolding. Streaming the screen into the model is how computer use should have worked all along.
 
-My verdict: worth the attention even if you can't run it. Watch how OpenAI's real-time safeguards hold up under real workloads, and expect the streaming agent loop to show up in open-source harnesses within weeks. The cursor is no longer only yours on a Mac, and that changes what "using a computer" means.
+My verdict: worth the attention even if you can't run it. I'll be watching how OpenAI's real-time safeguards hold up under real workloads, and I expect the streaming agent loop to show up in open-source harnesses within weeks. The cursor is no longer only yours on a Mac, and that changes what "using a computer" means.
