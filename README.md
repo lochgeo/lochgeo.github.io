@@ -95,7 +95,7 @@ date: YYYY-MM-DD HH:MM:SS +0530
 - **`_layouts`**: HTML templates (`default`, `page`, `post`, `reading`).
 - **`_includes`**: Reusable HTML snippets (meta tags, sidebar, post teaser, pullquote, SVG icons, analytics).
 - **`assets`**: `style.scss` (main stylesheet) and the vendored Simple Jekyll Search script.
-- **`_sass`**: Sass partials (syntax highlighting theme, SVG icons) imported by `assets/style.scss`.
+- **`_sass`**: Sass partials (syntax highlighting theme) imported by `assets/style.scss`.
 - **`images`**: Post images, logos, and favicons.
 - **`index.html`**, **`search.json`**, **`404.md`**: Home page, search index, and 404 page.
 
@@ -105,7 +105,7 @@ Originally based on Amit Merchant's MIT-licensed "simple-blog" theme (see [LICEN
 
 - [Pico CSS](https://github.com/picocss/pico) — classless CSS framework, loaded from CDN in `_layouts/default.html`
 - [Simple Jekyll Search](https://github.com/christian-fei/Simple-Jekyll-Search) — vendored at `assets/simple-jekyll-search.min.js`
-- [SVG icons](https://icomoon.io/)
+- [Simple Icons](https://simpleicons.org/) — footer icon paths inlined in `_includes/svg-icons.html`
 
 ## License
 

@@ -8,10 +8,9 @@
 
 $font-mono: ui-monospace, "Cascadia Mono", "JetBrains Mono", "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
 $font-display: "Space Grotesk", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
-$font-cursive: "Great Vibes", "Dancing Script", cursive;
+$font-cursive: "Great Vibes", cursive;
 
 @import "darcula";
-@import "svg-icons";
 
 // ---- Global niceties ----
 ::selection {
@@ -572,6 +571,9 @@ footer {
   border-top: 1px solid var(--pico-muted-border-color);
 
   .svg-icon {
+    display: inline-block;
+    width: 40px;
+    height: 40px;
     opacity: 0.8;
     transition: opacity 0.15s ease;
   }
