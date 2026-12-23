@@ -1,10 +1,14 @@
-# Lochlan's Blog
+# lochgeo's blog
 
-This is the repository for my personal blog, [lochgeo.github.io](https://lochgeo.github.io/). It is built with Jekyll and based on the "simple-blog" theme.
+Source for my personal blog, [lochgeo.github.io](https://lochgeo.github.io/). It is built with Jekyll and published via GitHub Pages. Posts cover generative AI and AI agents, software architecture, containers and Kubernetes, cloud, observability, and security.
+
+## Editorial note
+
+From September 2025 onward, all articles on this blog are edited with the help of LLMs.
 
 ## Local Development
 
-To run the site locally, you'll need to have Ruby and Bundler installed.
+You'll need Ruby and Bundler installed. No `Gemfile` is checked in — the production build is done by GitHub Pages when you push to `master` — so create a local one for previewing (the `Gemfile.lock` it generates is already ignored):
 
 1.  **Clone the repository:**
     ```sh
@@ -12,7 +16,11 @@ To run the site locally, you'll need to have Ruby and Bundler installed.
     cd lochgeo.github.io
     ```
 
-2.  **Install dependencies:**
+2.  **Create a Gemfile and install dependencies:**
+    ```ruby
+    source "https://rubygems.org"
+    gem "github-pages", group: :jekyll_plugins
+    ```
     ```sh
     bundle install
     ```
@@ -23,6 +31,8 @@ To run the site locally, you'll need to have Ruby and Bundler installed.
     ```
 
     The site will be available at `http://localhost:4000`. The `--livereload` flag will automatically refresh the page when you make changes to the files.
+
+    If `jekyll serve` fails on Ruby 3.0 or later because `webrick` is missing, run `bundle add webrick` and retry — see [GitHub's docs on testing a Pages site locally](https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/testing-your-github-pages-site-locally-with-jekyll).
 
 ## Creating a New Post
 
@@ -36,13 +46,18 @@ The file should start with the standard Jekyll front matter, for example:
 ---
 layout: post
 title: "Your Post Title"
-date: YYYY-MM-DD HH:MM:SS +/-TTTT
-categories: [example, category]
-tags: [tag1, tag2]
+date: YYYY-MM-DD HH:MM:SS +0530
+comments: true
+categories: [Generative AI]
+excerpt_separator: "<!--more-->"
 ---
 
 Your post content starts here...
+
+<!--more-->
 ```
+
+Site dates are rendered in `Asia/Kolkata` (set in `_config.yml`), hence the `+0530` offset above. Add `<!--more-->` after the opening paragraph — it feeds `post.excerpt` (Open Graph description and the search index), though the home page cards no longer use it (see below).
 
 ### Home page teasers
 
@@ -57,25 +72,41 @@ figures are skipped. `<!--more-->` is still respected by `post.excerpt`, which
 feeds the Open Graph description and the search index, so you can keep using it
 for those.
 
+### Reading digests
+
+Reading digests live in the separate `reading` collection under
+`_reading/YYYY/MM/YYYY-MM-DD.md` and are published at `/reading/...`. They only
+need a title and date in front matter — `_config.yml` supplies the `reading`
+layout by default:
+
+```yaml
+---
+title: "Reading Digest - DD Month YYYY"
+date: YYYY-MM-DD HH:MM:SS +0530
+---
+```
+
 ## Project Structure
 
-- **`_config.yml`**: Main Jekyll configuration.
+- **`_config.yml`**: Main Jekyll configuration (plugins, reading collection, teaser length).
 - **`_posts`**: Blog posts.
-- **`_pages`**: Static pages (About, Archive, etc.).
-- **`_layouts`**: HTML templates for pages and posts.
-- **`_includes`**: Reusable HTML snippets.
-- **`assets`**: CSS, JavaScript, and other static files.
-- **`_sass`**: Sass files for styling.
+- **`_reading`**: Reading digest entries, grouped by `YYYY/MM`.
+- **`_pages`**: Static pages (About, Archive, Categories, Reading, Search).
+- **`_layouts`**: HTML templates (`default`, `page`, `post`, `reading`).
+- **`_includes`**: Reusable HTML snippets (meta tags, sidebar, post teaser, pullquote, SVG icons, analytics).
+- **`assets`**: `style.scss` (main stylesheet) and the vendored Simple Jekyll Search script.
+- **`_sass`**: Sass partials (syntax highlighting theme) imported by `assets/style.scss`.
+- **`images`**: Post images, logos, and favicons.
+- **`index.html`**, **`search.json`**, **`404.md`**: Home page, search index, and 404 page.
 
 ## Credits
 
-This blog is based on the [simple-blog theme](https://github.com/AmitMerchant/simple-blog) by Amit Merchant. It also utilizes the following open-source projects:
+Originally based on Amit Merchant's MIT-licensed "simple-blog" theme (see [LICENSE](LICENSE)), since heavily customized in this repository. It also uses:
 
-- [Simple Jekyll Search](https://github.com/christian-fei/simple-jekyll-search)
-- [Pullquote.js](https://github.com/csb3/pullquote.js)
-- [normalize.css](https://github.com/necolas/normalize.css/)
-- [SVG icons](https://icomoon.io/)
+- [Pico CSS](https://github.com/picocss/pico) — classless CSS framework, loaded from CDN in `_layouts/default.html`
+- [Simple Jekyll Search](https://github.com/christian-fei/Simple-Jekyll-Search) — vendored at `assets/simple-jekyll-search.min.js`
+- [Simple Icons](https://simpleicons.org/) — footer icon paths inlined in `_includes/svg-icons.html`
 
 ## License
 
-The theme is available as open source under the terms of the [MIT License](LICENSE).
+Released under the MIT License — see [LICENSE](LICENSE).
