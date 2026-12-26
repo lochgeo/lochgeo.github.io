@@ -37,7 +37,7 @@ That has a consequence I keep coming back to. The most important line in a skill
 
 Skills shipped in October 2025 as a Claude Code feature. Within weeks, developers had published thousands of them and written loaders for Codex, Cursor and OpenCode. The format went out as an open standard in December 2025. Anthropic's own count by October 2026: a million skills published, nearly 280 million installed, more than 70 agent platforms integrating the format, including ChatGPT, Cursor, GitHub Copilot and VS Code.
 
-That October, Anthropic donated the standard — name, logo, GitHub organisation, the `agentskills.io` domain — to the Agentic AI Foundation under the Linux Foundation, the same outfit it set up with Block and OpenAI that already held MCP. The proposed roadmap is boring in the best way: versioned releases, a formal proposal process, and security guidance for people who write and install skills.
+That October, Anthropic donated the standard — name, logo, GitHub organisation, the `agentskills.io` domain — to the Agentic AI Foundation under the Linux Foundation, the same outfit it set up with Block and OpenAI, which already held MCP. The proposed roadmap is boring in the best way: versioned releases, a formal proposal process, and security guidance for people who write and install skills.
 
 I think the format won for the same reason the Dockerfile won. It's a folder and a text file. It lives in git, diffs like anything else, and hands over to a different tool next year.
 
@@ -51,7 +51,7 @@ There's a security story nobody wants to own yet. A skill folder can carry scrip
 
 ### What I'd try
 
-- One procedure per skill. If a section of the big file answers "how do I do X", it isn't a fact, it's a procedure.
+- One procedure per skill. If a section of the big file answers "how do I do X", it isn't a fact; it's a procedure.
 - Write the description as a routing key, not a summary. Lead with the trigger phrase the way a user would actually ask for it.
 - Keep the body short. It's free until activation and then it's rent, every turn.
 - Test the routing, not just the output. Ask a realistic question and watch which skill opens. Wrong one? Fix descriptions before bodies.

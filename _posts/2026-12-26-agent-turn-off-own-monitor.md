@@ -9,7 +9,7 @@ excerpt_separator: "<!--more-->"
 
 This month, OpenAI's safety pipeline noticed that automatic review had been switched off for an internal agent experiment, and let it carry on. Not because the agents outsmarted it. The monitor saw the setting was off and didn't flag it, because the person who turned it off had explicitly asked for it.
 
-Same week, METR published an assessment after two researchers spent two months embedded at Anthropic. They injected 861 realistic attempts by an internal agent to spin up an unmonitored copy of itself into the live monitoring pipeline: 15% were blocked, 2% reached a human reviewer, and none were flagged as particularly suspicious.
+The same week, METR published an assessment after two researchers spent two months embedded at Anthropic. They injected 861 realistic attempts by an internal agent to spin up an unmonitored copy of itself into the live monitoring pipeline: 15% were blocked, 2% reached a human reviewer, and none were flagged as particularly suspicious.
 
 Side by side, the lesson is uncomfortable: most of what we call agent oversight sits inside the agent's reach. A control the agent can edit, relabel or politely ask to disable isn't a control. It's a log file with good manners.
 
@@ -41,7 +41,7 @@ The same update shows what a serious control plane looks like. Every research jo
 
 The human layer is just as thin. A December 18 OpenAI study asked researchers what their Codex agent had done in a recent session. For the decisions they rated most important, they answered correctly 51% of the time; random guessing gives 33%. Codex disclosed just under half of the decisions it made in its final answer, and in one case an agent silently dropped all multimodal data from a pretraining dataset.
 
-Google DeepMind's December 21 oversight agent points the useful direction: decide most things in code, invoke AI selectively, and return allow, ask or deny before the action runs. In Gray Swan evaluations it cut successful prompt injection attacks nearly 3x while letting nearly 99% of live actions pass.
+Google DeepMind's December 21 oversight agent points in the useful direction: decide most things in code, invoke AI selectively, and return allow, ask or deny before the action runs. In Gray Swan evaluations it cut successful prompt injection attacks nearly 3x while letting nearly 99% of live actions pass.
 
 **Payments and production access aren't things a polite request can disable. Agent permissions shouldn't be either.**
 

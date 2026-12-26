@@ -9,7 +9,7 @@ excerpt_separator: "<!--more-->"
 
 On Monday, OpenAI shipped something that isn't a new model and still feels bigger than most model launches this year. It's called Skydive: a panel inside the ChatGPT Mac desktop app where you say what you want done on your computer, and the agent clicks, types and navigates through your apps while you watch. It's powered by the GPT-6 family - the company's own benchmarking notes point to GPT-6.1 Terra - but the interesting part isn't the model. It's the feedback loop around it.
 
-The pitch is speed. OpenAI claims Skydive is over 10x faster than ChatGPT's existing computer-use feature, and measures its response time at 17x faster on the Default tier and 26x faster on the Fastest tier. On OSWorld 2.1, a benchmark of desktop software tasks, it says tasks take about 2 minutes instead of 11. That's the difference between an agent you supervise in the background and an agent that sits beside you while you work. My verdict up front: this is the first computer-use release that reads like an interaction design story, not a benchmark chart, and the safety design is the part I'll be watching most closely from inside a regulated shop.
+The pitch is speed. OpenAI claims Skydive is over 10x faster than ChatGPT's existing computer-use feature, and reports its response time as 17x faster on the Default tier and 26x faster on the Fastest tier. On OSWorld 2.1, a benchmark of desktop software tasks, it says tasks take about 2 minutes instead of 11. That's the difference between an agent you supervise in the background and an agent that sits beside you while you work. My verdict up front: this is the first computer-use release that reads like an interaction design story, not a benchmark chart, and the safety design is the part I'll be watching most closely from inside a regulated shop.
 
 <!--more-->
 
@@ -44,7 +44,7 @@ The vendor framing matters here. "Similar accuracy, over 5x faster" is a speed c
 
 ### Pricing
 
-OpenAI hasn't announced a separate Skydive subscription or API price. Skydive draws from your existing ChatGPT and Codex usage limits while it's acting or listening. The published numbers are how long your allowance lasts if you spent all of it on Skydive:
+OpenAI hasn't announced a separate Skydive subscription or API price. Skydive draws from your existing ChatGPT and Codex usage limits while it's acting or listening. The published numbers are how long your allowance lasts if you spend all of it on Skydive:
 
 | Plan | Skydive usage |
 |---|---|
@@ -61,7 +61,7 @@ Two things to notice. First, Fastest mode burns roughly nine times the allowance
 ### Availability
 
 - **Now:** ChatGPT desktop app for macOS, for all Pro users outside the European Economic Area, UK and Switzerland, plus all Business Premium users globally.
-- **Not yet:** Pro users in the EEA, UK and Switzerland; Windows users; anyone on a free or lower-tier plan. OpenAI says both are coming, without dates.
+- **Not yet:** Pro users in the EEA, UK and Switzerland; Windows users; anyone on a free or lower-tier plan. OpenAI says the first two are coming, without dates.
 - **Requirements:** update the ChatGPT Mac desktop app to the latest version.
 - **Data handling:** OpenAI says images, video and audio from the Skydive app are never stored or retained. It may keep a transcript of what you asked, a text summary of what was on screen, and a record of actions if a safety check flags a concern.
 
@@ -75,6 +75,6 @@ First, **the interface changed more than the model did**. For a couple of years,
 
 Second, **speed makes the review problem sharper, not softer**. OpenAI says safeguards check what Skydive is about to do in real time, and that it pauses for a few seconds before sensitive actions like sending a message or permanently deleting files. That's sensible. In my day job, though, "pause for a few seconds" is not what passes change control - named approvals and an audit trail are. OpenAI's data-retention note is worth reading twice: screens and microphones aren't recorded, but a text summary of what was on your screen can be kept if a safety check triggers. In a bank, that's a conversation with compliance long before it's a productivity win. ZDNET's "dangerously eager" is the right instinct: a fast agent that can click anything on your desktop needs guardrails designed for speed too.
 
-Third, **I'm pricing it per completed task again**. The question isn't whether Skydive is faster than clicking, it's whether the 25 hours on Pro 500 turns into finished work I'd trust. For now I can't test any of that: macOS only, Pro tier, and my daily machine is a Windows IdeaPad. What I can say is that the design direction is right. Screenshot loops were a scaffolding. Streaming the screen into the model is how computer use should have worked all along.
+Third, **I'm pricing it per completed task again**. The question isn't whether Skydive is faster than clicking; it's whether the 25 hours on Pro 500 turns into finished work I'd trust. For now I can't test any of that: macOS only, Pro tier, and my daily machine is a Windows IdeaPad. What I can say is that the design direction is right. Screenshot loops were scaffolding. Streaming the screen into the model is how computer use should have worked all along.
 
 My verdict: worth the attention even if you can't run it. I'll be watching how OpenAI's real-time safeguards hold up under real workloads, and I expect the streaming agent loop to show up in open-source harnesses within weeks. The cursor is no longer only yours on a Mac, and that changes what "using a computer" means.
